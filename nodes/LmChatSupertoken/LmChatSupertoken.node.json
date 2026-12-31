@@ -1,0 +1,30 @@
+{
+	"categories": [
+		"AI",
+		"Development"
+	],
+	"codexVersion": "1.0",
+	"node": "n8n-nodes-supertoken.lmChatSupertoken",
+	"nodeVersion": "1.0",
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/yanstd888/n8n-nodes-supertoken#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/yanstd888/n8n-nodes-supertoken#readme"
+			}
+		]
+	},
+	"subcategories": {
+		"AI": [
+			"Language Models",
+			"Root Nodes"
+		],
+		"Language Models": [
+			"Chat Models (Recommended)"
+		]
+	}
+}

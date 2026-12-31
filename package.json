@@ -1,0 +1,58 @@
+{
+	"author": {
+		"email": "hi@yanstd.dev",
+		"name": "yanstd888"
+	},
+	"description": "n8n community node for SUPERTOKEN: prepaid, OpenAI-compatible AI API credits (not crypto). Chat Model sub-node plus a regular chat/model node.",
+	"devDependencies": {
+		"@n8n/node-cli": "1.7.5",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"files": [
+		"dist",
+		"!dist/tsconfig.tsbuildinfo"
+	],
+	"homepage": "https://supertoken.id",
+	"keywords": [
+		"n8n-community-node-package"
+	],
+	"license": "MIT",
+	"n8n": {
+		"aiNodeSdkVersion": 1,
+		"credentials": [
+			"dist/credentials/SupertokenApi.credentials.js"
+		],
+		"n8nNodesApiVersion": 1,
+		"nodes": [
+			"dist/nodes/Supertoken/Supertoken.node.js",
+			"dist/nodes/LmChatSupertoken/LmChatSupertoken.node.js"
+		],
+		"strict": true
+	},
+	"name": "n8n-nodes-supertoken",
+	"peerDependencies": {
+		"@n8n/ai-node-sdk": "*",
+		"n8n-workflow": "*"
+	},
+	"publishConfig": {
+		"access": "public",
+		"provenance": true
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/yanstd888/n8n-nodes-supertoken.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"prepublishOnly": "n8n-node prerelease",
+		"release": "n8n-node release"
+	},
+	"version": "0.1.0"
+}
