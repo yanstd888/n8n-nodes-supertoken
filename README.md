@@ -31,7 +31,7 @@ Saving the credential tests it with `GET /models`.
 A Chat Model sub-node for the **AI Agent**, **Basic LLM Chain**, and other root
 nodes that accept a chat model. Connect it to the **Model** input, pick the
 credential, and set **Model** to a SUPERTOKEN model ID, for example
-`st/GLM-5.3-Flash`. See supertoken.id for the current catalog. Optional
+`supertoken/glm-5.3-flash`. See supertoken.id for the current catalog. Optional
 **Sampling Temperature** and **Maximum Number of Tokens** are under **Options**.
 
 ### SUPERTOKEN
@@ -46,7 +46,7 @@ A regular node with two resources:
 
 1. Add an **AI Agent** node.
 2. On its **Model** connector, choose **SUPERTOKEN Chat Model**.
-3. Create the **SUPERTOKEN API** credential and set the model, e.g. `st/GLM-5.3-Flash`.
+3. Create the **SUPERTOKEN API** credential and set the model, e.g. `supertoken/glm-5.3-flash`.
 4. Run the workflow.
 
 ## Compatibility

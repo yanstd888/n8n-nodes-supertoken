@@ -102,7 +102,7 @@ export class Supertoken implements INodeType {
 				displayName: 'Model',
 				name: 'model',
 				type: 'string',
-				default: 'st/GLM-5.3-Flash',
+				default: 'supertoken/glm-5.3-flash',
 				required: true,
 				displayOptions: {
 					show: {
@@ -110,7 +110,7 @@ export class Supertoken implements INodeType {
 						operation: ['message'],
 					},
 				},
-				description: 'The model to use, for example st/GLM-5.3-Flash. See the SUPERTOKEN website for the current model catalog.',
+				description: 'The model to use, for example supertoken/glm-5.3-flash. See the SUPERTOKEN website for the current model catalog.',
 				routing: {
 					send: {
 						type: 'body',
